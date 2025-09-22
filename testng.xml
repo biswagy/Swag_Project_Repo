@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Remove or comment out the DOCTYPE line -->
+<!-- <!DOCTYPE suite SYSTEM "https://testing.org/testing-1.0.dtd"> -->
+<suite name="MyTestSuite">
+    <test name="LoginPage Test">
+        <classes>
+            <class name="com.qa.swag.testcases.LoginPageTest"/>
+        </classes>
+    </test>
+</suite>
